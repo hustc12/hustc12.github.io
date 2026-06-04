@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name - Academic Homepage</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="nav-logo">Your Name</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1 class="hero-name">Your Name</h1>
+        <p class="hero-title">Ph.D. Candidate / Researcher</p>
+        <p class="hero-affiliation">Department of Computer Science<br>University Name</p>
+        <p class="hero-bio">Passionate about pushing the boundaries of computing through high-performance systems, heterogeneous architectures, energy-efficient designs, and intelligent machine learning systems.</p>
+        <div class="hero-links">
+          <a href="mailto:your.email@university.edu" class="btn btn-primary">Email Me</a>
+          <a href="#publications" class="btn btn-outline">View Publications</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="avatar-placeholder">
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="45" r="22" fill="#c0c0c0"/>
+            <ellipse cx="60" cy="100" rx="35" ry="22" fill="#c0c0c0"/>
+          </svg>
+          <span>Photo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p>I am a researcher/Ph.D. candidate at the Department of Computer Science, University Name. My research focuses on building efficient and scalable computing systems that bridge hardware architectures and software systems.</p>
+        <p>My work spans across high-performance computing, heterogeneous computing platforms, energy-efficient system design, and machine learning systems optimization. I am particularly interested in co-designing hardware-software solutions for next-generation computing challenges.</p>
+        <h3>Education</h3>
+        <ul class="timeline">
+          <li>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <strong>Ph.D. in Computer Science</strong>
+              <span>University Name, 20XX - Present</span>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <strong>M.S. in Computer Science</strong>
+              <span>University Name, 20XX - 20XX</span>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <strong>B.S. in Computer Science</strong>
+              <span>University Name, 20XX - 20XX</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Section -->
+  <section class="section section-alt" id="research">
+    <div class="container">
+      <h2 class="section-title">Research Interests</h2>
+      <div class="research-grid">
+        <div class="research-card">
+          <div class="research-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M6 18h36" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="12" cy="14" r="1.5" fill="currentColor"/>
+              <circle cx="17" cy="14" r="1.5" fill="currentColor"/>
+              <circle cx="22" cy="14" r="1.5" fill="currentColor"/>
+              <path d="M14 26h8M14 31h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <rect x="28" y="23" width="8" height="10" rx="1" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>High Performance Computing</h3>
+          <p>Designing and optimizing parallel and distributed computing systems for large-scale scientific applications. Focus on MPI, OpenMP, and GPU-accelerated computing frameworks.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="26" y="8" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="8" y="26" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="26" y="26" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M22 15h4M15 22v4M33 22v4M22 33h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Heterogeneous Computing</h3>
+          <p>Exploring computing platforms that integrate diverse processors (CPU, GPU, FPGA, ASIC) to achieve optimal performance and efficiency for varied workloads.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 6v6M24 36v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M10 24H4M44 24h-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M20 24l3 3 5-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 12l4 4M32 32l4 4M12 36l4-4M32 16l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Energy Efficient Computing</h3>
+          <p>Developing power-aware algorithms, architectures, and runtime systems to minimize energy consumption while maintaining computational performance targets.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="32" cy="16" r="3" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="16" cy="32" r="3" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="32" cy="32" r="3" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="24" cy="24" r="3" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M18.5 17.5L21.5 22.5M29.5 17.5L26.5 22.5M18.5 30.5L21.5 25.5M29.5 30.5L26.5 25.5" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Machine Learning Systems</h3>
+          <p>Building efficient systems for training and deploying ML models, including distributed training frameworks, model compression, and hardware-aware neural architecture search.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications Section -->
+  <section class="section" id="publications">
+    <div class="container">
+      <h2 class="section-title">Selected Publications</h2>
+      <div class="publications-list">
+        <div class="pub-item">
+          <div class="pub-year">2025</div>
+          <div class="pub-details">
+            <h4>Paper Title: A Novel Approach to High-Performance Computing on Heterogeneous Systems</h4>
+            <p class="pub-authors"><strong>Your Name</strong>, Co-Author A, Co-Author B</p>
+            <p class="pub-venue">Proceedings of ACM/IEEE Conference (SC '25)</p>
+            <div class="pub-links">
+              <a href="#" class="pub-link">PDF</a>
+              <a href="#" class="pub-link">Code</a>
+              <a href="#" class="pub-link">BibTeX</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2024</div>
+          <div class="pub-details">
+            <h4>Energy-Efficient Distributed Training for Large Language Models</h4>
+            <p class="pub-authors"><strong>Your Name</strong>, Co-Author C, Co-Author D</p>
+            <p class="pub-venue">IEEE International Symposium on High-Performance Computer Architecture (HPCA '24)</p>
+            <div class="pub-links">
+              <a href="#" class="pub-link">PDF</a>
+              <a href="#" class="pub-link">Code</a>
+              <a href="#" class="pub-link">BibTeX</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2024</div>
+          <div class="pub-details">
+            <h4>Adaptive Scheduling for Machine Learning Workloads on Heterogeneous Clusters</h4>
+            <p class="pub-authors"><strong>Your Name</strong>, Co-Author E</p>
+            <p class="pub-venue">USENIX Symposium on Networked Systems Design and Implementation (NSDI '24)</p>
+            <div class="pub-links">
+              <a href="#" class="pub-link">PDF</a>
+              <a href="#" class="pub-link">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2023</div>
+          <div class="pub-details">
+            <h4>Power-Aware Neural Architecture Search for Edge Computing Devices</h4>
+            <p class="pub-authors">Co-Author F, <strong>Your Name</strong>, Co-Author G</p>
+            <p class="pub-venue">Conference on Neural Information Processing Systems (NeurIPS '23)</p>
+            <div class="pub-links">
+              <a href="#" class="pub-link">PDF</a>
+              <a href="#" class="pub-link">BibTeX</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaching Section -->
+  <section class="section section-alt" id="teaching">
+    <div class="container">
+      <h2 class="section-title">Teaching</h2>
+      <div class="teaching-grid">
+        <div class="teaching-card">
+          <span class="teaching-term">Spring 2025</span>
+          <h4>CS 6XX: Advanced High Performance Computing</h4>
+          <p>Graduate-level course covering parallel programming models, GPU computing, and performance optimization techniques.</p>
+        </div>
+        <div class="teaching-card">
+          <span class="teaching-term">Fall 2024</span>
+          <h4>CS 4XX: Introduction to Parallel Computing</h4>
+          <p>Undergraduate course on fundamentals of parallel algorithms, distributed systems, and heterogeneous computing.</p>
+        </div>
+        <div class="teaching-card">
+          <span class="teaching-term">Spring 2024</span>
+          <h4>CS 3XX: Computer Architecture</h4>
+          <p>Undergraduate course covering processor design, memory hierarchy, and energy-efficient architectures.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:your.email@university.edu">your.email@university.edu</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <div>
+              <strong>Office</strong>
+              <span>Room XXX, Building Name<br>University Name</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <div>
+              <strong>Links</strong>
+              <div class="social-links">
+                <a href="#">Google Scholar</a>
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter / X</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
